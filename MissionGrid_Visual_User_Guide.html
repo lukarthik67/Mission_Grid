@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MissionGrid — Visual User Guide</title>
+<style>
+:root{--bg:#0b1020;--p:#121a2e;--p2:#18233b;--line:#2a3854;--txt:#edf3ff;--muted:#a6b4ce;--blue:#7c9cff;--mint:#69e0bd;--gold:#ffd27a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#1a2b50 0,transparent 32%),var(--bg);color:var(--txt);font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:28px 20px 60px}.hero{padding:38px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(135deg,#7c9cff24,#69e0bd10)}
+.eyebrow{color:var(--mint);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,62px);line-height:1.04;margin:12px 0}.hero p{color:var(--muted);max-width:700px;font-size:17px;margin:0}
+.pills,nav{display:flex;gap:8px;flex-wrap:wrap}.pills{margin-top:22px}.pill,nav a{border:1px solid #425476;border-radius:999px;padding:6px 11px;color:#d9e5ff;background:#101a2c;font-size:12px;text-decoration:none}nav{padding:18px 0 28px}nav a{border-radius:10px;font-size:13px}nav a:hover{border-color:var(--blue)}
+section{margin-top:30px;scroll-margin-top:15px}.head{display:flex;gap:14px;align-items:end;justify-content:space-between;margin-bottom:14px}.head h2{font-size:26px;margin:0}.head p{margin:0;color:var(--muted);max-width:520px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card,.step{background:linear-gradient(180deg,var(--p),#101729);border:1px solid var(--line);border-radius:17px;padding:19px}.card h3{margin:8px 0 5px;font-size:19px}.card p,.step p{margin:0;color:var(--muted)}.icon{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#253657;color:var(--mint);font-size:21px;font-weight:800}.tag{display:inline-block;margin-top:13px;border-radius:7px;padding:4px 8px;font-size:11px;background:#1c2b46;color:#c8d7ff}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.num{width:28px;height:28px;display:grid;place-items:center;border-radius:9px;background:var(--blue);color:#071021;font-weight:900}.step h3{font-size:15px;margin:11px 0 5px}.step p{font-size:13px}
+.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:16px;background:var(--p);border:1px solid var(--line);border-radius:15px}.flow span{padding:8px 12px;background:#20304d;border:1px solid #34496d;border-radius:9px;font-weight:650}.flow b{color:var(--mint)}.mini{font-size:12px;color:var(--muted)}.callout{border-left:3px solid var(--gold);padding:12px 15px;background:#241f19;color:#e8dcc8;border-radius:0 10px 10px 0;margin-top:15px}.footer{margin-top:34px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:13px}.toplink{float:right;color:var(--mint);text-decoration:none}
+@media(max-width:720px){.wrap{padding:15px 12px 35px}.hero{padding:24px}.grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.head{display:block}.head p{margin-top:6px}}
+@media print{body{background:white;color:#172033}.hero,.card,.step,.flow{background:white;border-color:#cbd3df}.hero p,.card p,.head p,.step p,.mini,.footer{color:#46536a}.pill,nav a,.flow span,.tag{background:#f2f5fa;color:#172033;border-color:#cbd3df}.icon{background:#eaf0ff;color:#234dba}.callout{background:#fff9ed;color:#5d4520}.wrap{max-width:none;padding:0}nav{display:none}.card,.step{break-inside:avoid}}
+</style></head><body><main class="wrap" id="top">
+<header class="hero"><div class="eyebrow">MissionGrid · Quick-start handbook</div><h1>Find your way<br>around MissionGrid.</h1><p>A visual guide to the main pages, what each page is for, and the basic workflow for planning your month, managing tasks, and reviewing progress.</p><div class="pills"><span class="pill">8 main pages</span><span class="pill">Task planning</span><span class="pill">Progress tracking</span><span class="pill">Backup & export</span></div></header>
+<nav><a href="#start">Start here</a><a href="#map">Navigation map</a><a href="#pages">All pages</a><a href="#workflow">Daily workflow</a><a href="#controls">Useful controls</a><a href="#backup">Data & backup</a></nav>
+<section id="start"><div class="head"><h2>01 · Start here</h2><p>Use this route the first time you open MissionGrid.</p></div><div class="steps">
+<article class="step"><div class="num">1</div><h3>Sign in</h3><p>Create an account or sign in using the options on the login screen.</p></article>
+<article class="step"><div class="num">2</div><h3>Open Dashboard</h3><p>Start here for an overview and common actions.</p></article>
+<article class="step"><div class="num">3</div><h3>Choose a month</h3><p>Use the top month selector. Add a month when you need a new planning period.</p></article>
+<article class="step"><div class="num">4</div><h3>Add a task</h3><p>Use Quick Add or open Tasks/Calendar to add a task to a date and category.</p></article>
+</div></section>
+<section id="map"><div class="head"><h2>02 · Navigation map</h2><p>The pages are accessible from the main navigation. The month selector and quick actions are in the top area.</p></div><div class="flow"><span>Dashboard</span><b>→</b><span>Tasks</span><b>→</b><span>Calendar</span><b>→</b><span>Progress</span><b>→</b><span>Analytics</span></div><p class="mini">Supporting pages: Notes · Resources · Settings. This is a suggested workflow, not a required sequence.</p></section>
+<section id="pages"><div class="head"><h2>03 · What each page does</h2><p>Use this as a quick reference when you are unsure where a feature belongs.</p></div><div class="grid">
+<article class="card"><div class="icon">⌂</div><h3>Dashboard</h3><p>Your starting point. Review the current planning context and use common actions to get into your work quickly.</p><span class="tag">Start here · Quick actions</span></article>
+<article class="card"><div class="icon">✓</div><h3>Tasks</h3><p>Add tasks, edit details, mark work complete, and organize work by date and category.</p><span class="tag">Create · Edit · Complete</span></article>
+<article class="card"><div class="icon">▥</div><h3>Progress</h3><p>Review completion and study-goal progress to understand how consistently you are moving toward targets.</p><span class="tag">Goals · Completion</span></article>
+<article class="card"><div class="icon">▦</div><h3>Calendar</h3><p>View your month by date. Navigate months, select a day, and view or organize tasks for that date.</p><span class="tag">Dates · Monthly plan</span></article>
+<article class="card"><div class="icon">▤</div><h3>Notes</h3><p>Keep supporting notes in one place so useful context does not get mixed into task titles.</p><span class="tag">Reference notes</span></article>
+<article class="card"><div class="icon">◔</div><h3>Analytics</h3><p>Review summaries of task activity and completion patterns to see how your plan is going.</p><span class="tag">Reports · Trends</span></article>
+<article class="card"><div class="icon">▣</div><h3>Resources</h3><p>Keep useful learning or work resources together so you can return to them while completing tasks.</p><span class="tag">Links · Learning material</span></article>
+<article class="card"><div class="icon">⚙</div><h3>Settings</h3><p>Manage available preferences and app options, including notifications, categories, and data export or restore tools.</p><span class="tag">Preferences · Data tools</span></article>
+</div></section>
+<section id="workflow"><div class="head"><h2>04 · A simple everyday workflow</h2><p>A repeatable loop for using MissionGrid without getting lost in the pages.</p></div><div class="steps">
+<article class="step"><div class="num">A</div><h3>Plan</h3><p>Choose the month and add tasks for specific dates.</p></article>
+<article class="step"><div class="num">B</div><h3>Do</h3><p>Open Tasks and update details as your work changes.</p></article>
+<article class="step"><div class="num">C</div><h3>Update</h3><p>Mark completed tasks as done so progress stays accurate.</p></article>
+<article class="step"><div class="num">D</div><h3>Review</h3><p>Check Progress or Analytics and adjust the next plan.</p></article>
+</div></section>
+<section id="controls"><div class="head"><h2>05 · Useful controls</h2><p>These controls may appear in the top bar or within the relevant page.</p></div><div class="grid">
+<article class="card"><h3>Month selector</h3><p>Choose the month you want to work on. Use previous/next controls to move between available months, or choose Add month when needed.</p></article>
+<article class="card"><h3>Quick Add</h3><p>Create a task quickly without navigating through every section first.</p></article>
+<article class="card"><h3>Notifications & reminders</h3><p>Use the notification control to review in-app updates. Preferences are managed in Settings. Browser notifications may require permission.</p></article>
+<article class="card"><h3>Categories</h3><p>Organize tasks around your own areas of work. Add and customize categories to suit your workflow.</p></article>
+</div></section>
+<section id="backup"><div class="head"><h2>06 · Export and protect your data</h2><p>Keep a backup before making major changes or switching devices.</p></div><div class="grid">
+<article class="card"><div class="icon">{ }</div><h3>JSON backup</h3><p>Export a JSON backup that MissionGrid can import later. Keep the file somewhere safe.</p><span class="tag">Backup · Restore</span></article>
+<article class="card"><div class="icon">▤</div><h3>PDF report</h3><p>Export a readable report. In the print dialog, choose Save as PDF if available.</p><span class="tag">Readable report</span></article>
+</div><div class="callout"><strong>Good practice:</strong> confirm your data has saved or synced after important changes. Keep a separate JSON backup periodically. Never share your password or private backup files publicly.</div></section>
+<footer class="footer"><a class="toplink" href="#top">Back to top ↑</a><strong>MissionGrid · Visual User Guide</strong><br>Made for new users. Page labels and available actions can vary slightly by version.</footer>
+</main></body></html>
