@@ -1036,10 +1036,9 @@ async function processAvatarFile(file) {
   } catch (err) { toast(err.message || "Could not update profile photo."); }
 }
 
-function defaultConfig(){ return { tabs: [
-  { id: "t_" + rid(), name: "Placements", icon: "💼", hue: 255 },
-  { id: "t_" + rid(), name: "UPSC", icon: "🏛️", hue: 150 },
-  { id: "t_" + rid(), name: "Academics", icon: "🎓", hue: 215 } ] }; }
+function defaultConfig() {
+    return { tabs: [] };
+}
 function newMonthDoc(key, everyDay, mission){
   const rows = [];
   if (everyDay) for (let d = 1; d <= daysIn(key); d++) rows.push({ id: "r_" + rid(), date: key + "-" + pad(d), tasks: {} });
