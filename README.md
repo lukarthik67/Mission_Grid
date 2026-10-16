@@ -87,19 +87,7 @@ A user ID is not the same as a login session. Deleting an account and registerin
 
 The exact tables and relationships depend on the SQL schema and application version deployed. Review the current schema and access policies before making database changes.
 
-## Privacy and Security
-Security depends on both the client application and backend configuration. For a production deployment:
-- Enable and verify **Row Level Security (RLS)** on tables containing user-specific data.
-- Write policies that restrict reads, inserts, updates, and deletes to records the authenticated user is authorized to access.
-- Do not rely only on client-side filters to enforce data isolation.
-- Never expose a Supabase `service_role` key, database password, or other privileged secret in browser code or a public repository.
-- Use only the public/anon key intended for client-side use, together with correctly configured RLS policies.
-- Keep credentials in environment variables or the hosting provider’s secret manager where appropriate.
-- Do not store plaintext passwords in application profile tables. Let the authentication provider manage passwords.
-- Collect only the personal data needed for the application’s functionality.
-- Back up important data before schema migrations, bulk deletions, or restoration operations.
 
-These are deployment recommendations, not a guarantee that every item is already configured in every MissionGrid version. Review and test the actual deployment before inviting users.
 
 ## Backups and Exports
 If export tools are enabled:
@@ -205,8 +193,7 @@ For code changes:
 3. Test authentication, data isolation, and persistence when changing database-related code.
 4. Update this README when user-visible behavior or setup steps change.
 
-## License
-No license is specified in this README. Add a `LICENSE` file and replace this section with the applicable license before presenting the repository as open source. Without an explicit license, others generally do not receive permission to reuse, modify, or redistribute the project beyond applicable legal exceptions.
+
 
 ## Contact
 For questions or feedback, open an issue in the project repository if issues are enabled. Add the project maintainer’s preferred contact details here if appropriate.
