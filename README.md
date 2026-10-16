@@ -195,8 +195,6 @@ For code changes:
 
 
 
-## Contact
-For questions or feedback, open an issue in the project repository if issues are enabled. Add the project maintainer’s preferred contact details here if appropriate.
 
 ---
 
